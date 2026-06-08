@@ -51,7 +51,7 @@ const Contact = () => {
                             </div>
                             <div className="flex items-center space-x-4">
                                 <div className="bg-white/10 p-4 rounded-xl text-white"><MapPin /></div>
-                                <div><p className="text-blue-100 text-sm">Location</p><p className="font-bold">Ind. Area, Mohali, Punjab</p></div>
+                                <div><p className="text-blue-100 text-sm">Location</p><p className="font-bold">99 Neptun Ind. Park, S.P. Ring Road, Odhav, Ahmedabad-382415</p></div>
                             </div>
                         </div>
                     </div>
